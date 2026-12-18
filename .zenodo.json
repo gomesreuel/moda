@@ -1,0 +1,10 @@
+{
+  "title": "MODA: ferramentas livres para ensinar e aprender arte (página de links)",
+  "upload_type": "software",
+  "description": "<p>Página de links do MODA (Movimento de Orientação do Docente de Arte), que reúne as ferramentas livres e gratuitas criadas por Reuel Gomes para ensinar e aprender arte: Autônomos, Coletivos, Traço, Alinhavo, Marcação e Deixa.</p><p>Cada cartão lê nome, descrição e ícone do manifest.webmanifest de cada app, e versão e DOI do CITATION.cff, para se atualizar sozinho. Tem filtro por área, compartilhamento, dicas para instalar no celular, seção de apoio por Pix e layouts próprios para celular e computador.</p><p>Acesse: https://gomesreuel.github.io/moda/</p>",
+  "creators": [{"name": "Silva, Reuel Gomes da"}],
+  "keywords": ["ensino de arte", "educação profissional e tecnológica", "recursos educacionais abertos", "música", "dança", "teatro", "figurino", "MODA"],
+  "language": "por",
+  "license": "MIT",
+  "notes": "Código sob licença MIT. Desenvolvido com mediação do Claude (Anthropic)."
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Se usar esta página, cite-a assim."
+title: "MODA: ferramentas livres para ensinar e aprender arte (página de links)"
+type: software
+authors:
+  - family-names: "Silva"
+    given-names: "Reuel Gomes da"
+    email: "reuel.aulas@gmail.com"
+license: MIT
+url: "https://gomesreuel.github.io/moda/"
+repository-code: "https://github.com/gomesreuel/moda"
+version: "1.1.0"
+date-released: "2026-12-17"
+keywords:
+  - ensino de arte
+  - educação profissional e tecnológica
+  - recursos educacionais abertos
+  - MODA
