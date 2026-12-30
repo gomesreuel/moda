@@ -10,8 +10,8 @@ license: MIT
 doi: "10.5281/zenodo.25365281"
 url: "https://gomesreuel.github.io/moda/"
 repository-code: "https://github.com/gomesreuel/moda"
-version: "1.3.0"
-date-released: "2026-12-28"
+version: "1.4.0"
+date-released: "2026-12-30"
 keywords:
   - ensino de arte
   - educação profissional e tecnológica

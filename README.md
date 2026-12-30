@@ -6,7 +6,7 @@ Página de links do **MODA – Movimento de Orientação do Docente de Arte** (I
 
 Site: https://gomesreuel.github.io/moda/
 
-Reúne as ferramentas livres criadas por Reuel Gomes: Autônomos, Coletivos, Traço, Alinhavo, Marcação, Deixa, SOLO e Brincantes.
+Reúne as ferramentas livres criadas por Reuel Gomes: Autônomos, Coletivos, Traço, Alinhavo, Marcação, Deixa, SOLO, Brincantes e Vinco.
 
 ## Como os cartões se atualizam
 
